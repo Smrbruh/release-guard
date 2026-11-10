@@ -1,12 +1,18 @@
-# Release Guard
+<a id="release-guard"></a>
+
+<p>
+  <img src="docs/assets/project-header.svg" alt="Release Guard — Promote releases on evidence." width="100%">
+</p>
 
 [![Checks](https://github.com/nazek52/release-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/nazek52/release-guard/actions/workflows/ci.yml)
 
-An explainable, fail-closed canary gate. Compare a candidate to a baseline over consecutive windows and return **PASS**, **FAIL**, or **HOLD** with machine-readable evidence. A missing metric must never silently approve a release.
+An explainable, fail-closed canary gate. Compare a candidate with a baseline over consecutive windows and return **PASS**, **FAIL**, or **HOLD** with machine-readable evidence. Missing, stale, or insufficient metrics cannot silently approve a release.
 
-**Python · statistics · CI/CD · Docker · operational failure testing**
+**Python · statistics · Docker · CI/CD**
 
-[Русский разбор и подготовка к интервью](docs/INTERVIEW.ru.md) · [Design decisions](docs/architecture.md) · [Runbook](docs/runbook.md) · [Verification](docs/verification.md)
+[Quick start](#run-in-two-minutes) · [HTTP demo](#real-http-demonstration) · [Architecture](docs/architecture.md) · [Verification](docs/verification.md) · [Русский разбор](docs/INTERVIEW.ru.md)
+
+---
 
 ## What makes it useful
 
